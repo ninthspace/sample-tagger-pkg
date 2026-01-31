@@ -205,6 +205,29 @@ The SQLite database uses a many-to-many tags system:
 
 Databases created with an older version (v1, using category/subcategory columns) are automatically migrated to the tags system on first open.
 
+## Claude Code Skill
+
+Sample Tagger includes a [Claude Code](https://claude.ai/code) skill that lets Claude help you search and manage your sample library conversationally. When the skill is installed, you can ask things like:
+
+- "find kicks around 128bpm"
+- "show me pads in A minor"
+- "organise my drums into folders"
+- "how many bass sounds do I have?"
+
+Claude translates natural language into the appropriate `sample-search`, `sample-browse`, or `sample-organise` commands.
+
+### Installing the skill
+
+Copy the skill into your Claude Code skills folder:
+
+```bash
+mkdir -p ~/.claude/skills/sample-tagger/assets
+cp skills/SKILL.md ~/.claude/skills/sample-tagger/
+cp -r . ~/.claude/skills/sample-tagger/assets/sample-tagger-pkg/
+```
+
+The skill definition is in `skills/SKILL.md`. See the [Claude Code docs](https://docs.anthropic.com/en/docs/claude-code) for more on custom skills.
+
 ## Development
 
 ```bash
